@@ -1,5 +1,5 @@
 from typing import List, Dict
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 from itertools import product
 
 path: str = "input.in"

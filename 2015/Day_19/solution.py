@@ -1,6 +1,6 @@
 import re
 
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 
 data = open("input.in").read().split("\n")
 sample = open("sample.in").read().split("\n")

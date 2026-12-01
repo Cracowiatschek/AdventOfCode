@@ -11,7 +11,7 @@ def init_data(path):  # function for create input/test dataset
 
 def solver():
 
-    scoreboard: dict[str: dict] = {}  # initialize scoreboard/result_board for my solutions
+    scoreboard: dict = {}  # initialize scoreboard/result_board for my solutions
     base_path = Path(".")  # initialize local path
 
     for solution_file in base_path.rglob("solution.py"):  # iterate all challenge solutions dirs
@@ -31,7 +31,7 @@ def solver():
         try:
             with open(test_path, "r") as test:
                 test_code: str = test.read()  # initialize tests code
-                test_vars: dict[str: None] = {"data": test_data, "solution": __import__("solution")}  # initialize local variables for tests
+                test_vars: dict = {"data": test_data, "solution": __import__("solution")}  # initialize local variables for tests
                 exec(test_code, test_vars)  # execute test file
 
                 if 'run_tests' in test_vars: # get tests result
@@ -45,7 +45,7 @@ def solver():
                                 solution_code: str = solution.read()  # initialize solution code
                                 input_data = init_data(input_path)  # initialize challenge data
 
-                                solution_vars: dict[str: None] = {"data": input_data}  # initialize local variables for solution file
+                                solution_vars: dict = {"data": input_data}  # initialize local variables for solution file
                                 exec(solution_code, solution_vars)  # execute solution file
 
                                 result = solution_vars["output"](input_data)  # get solution of challenge
@@ -61,7 +61,7 @@ def solver():
     return scoreboard  # return my scoreboard for rendering
 
 
-def score_board_render(scoreboard: dict[str:dict]):
+def score_board_render(scoreboard: dict):
     table = Table(title = "Advent of Code 2024: Results")  # initialize header of solution board
 
     table.add_column("Challenge", justify = "center", style = "cyan", no_wrap = True)  # initialize headers of all columns

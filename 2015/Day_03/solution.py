@@ -1,4 +1,4 @@
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 data = list(open('input.in', 'r').read())
 
 # position = []

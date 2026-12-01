@@ -1,4 +1,4 @@
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 from math import isqrt
 
 data = 36000000

@@ -2,7 +2,7 @@ from typing import List, Dict
 
 from fontTools.ttLib.tables.ttProgram import instructions
 
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 from itertools import product
 
 

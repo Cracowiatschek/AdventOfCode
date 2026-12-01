@@ -1,4 +1,4 @@
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 data = open('input.in', 'r').read()
 
 upstairs = data.count("(")

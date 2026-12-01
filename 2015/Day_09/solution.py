@@ -1,5 +1,5 @@
 import itertools
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 
 sample = open('sample.in', 'r').read().split("\n")
 data = open('input.in', 'r').read().split("\n")

@@ -1,6 +1,6 @@
 import json
 import re
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 
 
 data = json.load(open("input.json", 'r'))

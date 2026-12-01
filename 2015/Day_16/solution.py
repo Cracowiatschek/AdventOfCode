@@ -1,6 +1,6 @@
 import re
 
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 
 data = open("input.in","r").read().split("\n")
 footprints = {

@@ -1,5 +1,5 @@
 from itertools import combinations
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 
 
 sample = [int(i) for i in open("sample.in").read().split("\n")]

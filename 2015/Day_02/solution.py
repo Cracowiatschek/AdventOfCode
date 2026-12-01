@@ -1,4 +1,4 @@
-from solutionPrinter import solution_println as sp
+from AdventOfCode.solutionPrinter import solution_println as sp
 data = [[int(j) for j in i.split('x')] for i in open('input.in', 'r').read().split('\n')]
 
 

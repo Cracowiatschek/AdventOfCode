@@ -34,7 +34,8 @@ def get_metadata(year, day):
     if code_after_phrase is None:
         codes = [restricted_code for restricted_code in [code.get_text(strip = True) for code in soup.find_all("code")]
                  if "\n" in restricted_code]
-        return challenge_title, codes[0]
+        if len(codes) > 0:
+            return challenge_title, codes[0]
 
     return challenge_title, code_after_phrase
 
