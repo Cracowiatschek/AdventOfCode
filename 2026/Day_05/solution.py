@@ -2,9 +2,6 @@ from collections import deque
 
 name: str = "Day 5: Rhythmic Factory"
 
-f = open("sample.in", "r").read().split('\n')
-data = f[0].split(' ')
-
 
 class RhythmicFactory:
     def __init__(self):
@@ -156,20 +153,14 @@ class RhythmicFactory:
 
 
 
-r = RhythmicFactory()
 
-r.read_instructions(data)
-# print(r.instructions)
-r.run()
-r.big_run()
-print(sum(r.result), len(r.result), r.result2)
-print(sorted(r.result))
 
-print(35332647, 35332647 <= r.result2, r.result2)
 
 def output(data: list[str]) -> tuple:  # get solution outputs for framework
-    # solution body
-    solution_1: int = 0
+    r = RhythmicFactory()
+    r.read_instructions(data[0].split(' '))
+    r.run()
+    solution_1: int = sum(r.result)
     solution_2: int = 0
 
     return solution_1, solution_2  # change variables to correct
